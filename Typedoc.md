@@ -1,4 +1,3 @@
-# TypeDoc
 The OSH Viewer uses [Typedoc](https://typedoc.org/) to help describe its structure. It generates a browsable overview of classes, interfaces, etc.
 
 ## To generate TypeDoc:
