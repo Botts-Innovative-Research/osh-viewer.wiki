@@ -1,3 +1,8 @@
 **Developer Documentation**
 * [Developing a New Visualization Type](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Developing-a-New-Visualization-Type)
+  * [Descriptor.ts](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Descriptor.ts)
+  * [Config.vue](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Config.vue)
+  * [Customize.vue]
+  * [Builder.ts]
+  * [Viztype.vue]
 * [Configuring Wizard Visualizations](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Configuring-Wizard-Visualizations)
