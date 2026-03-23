@@ -1,1 +1,0 @@
-This contains documentation, guides, and templates for how to develop new visualization types and add/remove them as available types in the OSH Viewer.
