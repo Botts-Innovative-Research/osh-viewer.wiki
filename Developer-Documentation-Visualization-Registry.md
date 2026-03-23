@@ -1,0 +1,1 @@
+The Visualization Registry can be found under `src/components/menus/visualization-wizard/VisualizationRegistry.ts`
