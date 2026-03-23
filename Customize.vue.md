@@ -12,7 +12,7 @@ const props = defineProps<{
 ```
 
 ## Creating New Customization Inputs
-If developing a new visualization type that requires new customization inputs, create a new input component following [this guide]().
+If developing a new visualization type that requires new customization inputs, create a new input component following [this guide](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Creating-New-Customization-Inputs).
 
 ## Input Validation
 Input validation for the customization step is handled by the `useComponentValidation` hook with defined `VisualizationComponentEmits` emits.
