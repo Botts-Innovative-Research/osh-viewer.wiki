@@ -23,3 +23,8 @@ Additional files may be included, depending on the visualization type, to handle
 * **`Customize.vue`** - Vue component for the customization step in the wizard.
 * **`Builder.ts`** - builds the `VisualizationComponents` needed to create a new `OSHVisualization`.
 * **`Viztype.vue`** - Vue component to render the visualization. The name of the visualization type is used to name this component.
+
+## Integration
+Once the visualization with all its required files is developed, it must be connected to the Visualization Wizard and the Viewer in order to work.
+1. Follow [Configuring Wizard Visualizations](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Configuring-Wizard-Visualizations) to include the new visualization type in the wizard.
+2. Follow [Rendering Visualizations](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Rendering-Visualizations) to ensure the visualization is rendered in the viewer in the proper location.
