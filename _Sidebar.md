@@ -8,6 +8,7 @@
   * [Descriptor.ts](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Descriptor.ts)
   * [Config.vue](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Config.vue)
   * [Customize.vue](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Customize.vue)
+    * [Creating New Customization Inputs](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Creating-New-Customization-Inputs)
   * [Builder.ts](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Builder.ts)
   * [Viztype.vue](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Viztype.vue)
 * [Configuring Wizard Visualizations](https://github.com/Botts-Innovative-Research/osh-viewer/wiki/Configuring-Wizard-Visualizations)
