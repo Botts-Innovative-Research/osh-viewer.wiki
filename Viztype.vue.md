@@ -47,6 +47,11 @@ export function createDatasource(dsProps: ISweApiDataSourceProperties) {
   return dsInstance;
 }
 ```
+Once the datastream is created, keep the datastream instances stored and connect them.
+```
+dsInstance.connect();
+dsInstances.push(dsInstance);
+```
 
 ## Cleanup on Unmount
 When a visualization is deleted, all streams need to be disconnected. The `useVisualizationCleanup()` hook exists to easily delete any associated streams on unmount.
