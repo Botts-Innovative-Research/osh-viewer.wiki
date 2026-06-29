@@ -5,9 +5,9 @@ Ex: `airplane.svg` -> `airplane.png`
 2. Use inkscape to convert to .png
 
 ```
-inkscape airplane.svg \\
---export-type=png \\
---export-filename=airplane.png \\
---export-width=256 \\
+inkscape airplane.svg \
+--export-type=png \
+--export-filename=airplane.png \
+--export-width=256 \
 --export-height=256
 ```
